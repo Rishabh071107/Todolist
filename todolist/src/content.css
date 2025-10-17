@@ -1,0 +1,46 @@
+ul li{
+    list-style: none;
+}
+
+.cont{
+    margin-left: 600px;
+    margin-top: 200px;
+    border: 4px dotted purple;
+    width: 300px;
+    padding-left: 50px;
+    padding-top: 50px;
+    border-radius: 25px;
+}
+
+.inp{
+    border-radius: 25px;
+    width: 200px;
+    height: 40px;
+    border: 1px solid purple;
+}
+
+.addbut{
+    border-radius: 25px;
+      border: 1px solid purple; 
+    height: 40px;
+}
+.task{
+    font-size: 25px;
+    font-family: Roboto;
+    color: purple;
+
+}
+.yike2{
+    font-family: Bitcount Single Ink;
+    font-style: bold;
+}
+
+.check{
+    width: 20px;
+}
+.badbut{
+      border-radius: 25px;
+      border: 1px solid purple; 
+    height: 40px;
+    width: 50px;
+}
