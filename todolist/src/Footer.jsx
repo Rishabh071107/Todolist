@@ -6,9 +6,7 @@
     <br></br>
   
      <footer>
-       <h1>
-            Broooo Vanakkam broo
-       </h1>
+      
      </footer>
      </>
    )
